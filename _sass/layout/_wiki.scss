@@ -1,14 +1,33 @@
 .wiki {
     min-height: 100vh;
     padding: 0;
-    background: var(--background-color);
-    color: var(--text-color);
-}
+    background: var(--wiki-background);
+    color: var(--wiki-text);
+    
+    &--default {
 
-/* media queries */
+    }
 
-@media (max-width: 700px) {
-    .wiki {
-        padding: 0.75rem;
+    &__content {
+        padding: 1rem;
+
+        @media (max-width: 700px) {
+            padding: 0.75rem;
+        }
+    }
+    
+    &__content-block {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    &__block-header {
+        font-size: 18pt;
+        border-bottom: 1px solid var(--wiki-border);
+
+        &--compact {
+            margin-bottom: 0.5rem;
+        }
     }
 }
